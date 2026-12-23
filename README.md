@@ -6,18 +6,41 @@
 <p align="center">
   <a href="https://giovannapbraga.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-A32F57?style=for-the-badge&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/giovannapellegrinip"><img src="https://img.shields.io/badge/LinkedIn-EFA9BC?style=for-the-badge&logo=linkedin&logoColor=3F2433&labelColor=EFA9BC&color=EFA9BC" alt="LinkedIn"></a>
+  <a href="https://cstech.dev.br"><img src="https://img.shields.io/badge/CS%20TECH-1B2A4A?style=for-the-badge" alt="CS TECH"></a>
+  <a href="https://clarajud.com.br"><img src="https://img.shields.io/badge/ClaraJud-C9A44C?style=for-the-badge&labelColor=111111" alt="ClaraJud"></a>
   <img src="https://img.shields.io/badge/Cruzeiro%2C%20SP%20%C2%B7%20remoto-FBE3E9?style=for-the-badge" alt="Cruzeiro, SP, trabalho remoto">
 </p>
 
 ### Oi! 🎀
 
-Tenho mais de 6 anos em rotinas jurídicas, do gabinete do Tribunal de Justiça de São Paulo ao escritório. Hoje trabalho com **Legal Operations** e crio robôs em **Python** e **JavaScript** para o trabalho repetitivo: eles procuram processos, anexam documentos e organizam intimações.
+Tenho mais de 6 anos em rotinas jurídicas, do gabinete do Tribunal de Justiça de São Paulo ao escritório. Hoje trabalho com **Legal Operations**, tenho uma empresa de tecnologia e crio robôs em **Python** e **JavaScript** para o trabalho repetitivo: eles procuram processos, anexam documentos e organizam intimações.
 
 A automação veio de olhar a rotina e perguntar o que dava para um robô fazer.
 
 <p align="center">
   <img src="tempo.svg" width="100%" alt="Tempo de uma rodada de anexos: à mão, 1 hora. Com o robô, 5 minutos.">
 </p>
+
+### Meus negócios
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>CS TECH · Soluções em TI</h4>
+      Empresa de tecnologia com suporte de TI em software e hardware e sistemas sob medida para cada negócio.
+      <br><br>
+      <a href="https://cstech.dev.br">cstech.dev.br →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>ClaraJud</h4>
+      Software de gestão jurídica desenvolvido pela CS TECH. Preenche contratos e procurações e organiza a rotina do escritório.
+      <br><br>
+      <a href="https://clarajud.com.br">clarajud.com.br →</a>
+    </td>
+  </tr>
+</table>
+
+Para gerir o negócio, trabalho com vários agentes de IA, como o Claude: eles me ajudam com os sites, o marketing, a organização das tarefas e o dia a dia da empresa.
 
 ### Projetos
 
